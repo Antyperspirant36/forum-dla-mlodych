@@ -1,26 +1,83 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+	--background: #ffffff;
+	--foreground: #171717;
+
+	--light-primary: #305de9;
+	--light-secondary: #ca020f;
+	--light-tetriary: #f3c353;
+	--light-quaternary: #f88ccb;
+	--light-primary-darker: #123bb7;
+	--light-secondary-darker: #9e030e;
+	--light-tetriary-darker: #c59b3a;
+	--light-quaternary-darker: #f83ea6;
+
+	--dark-primary: #903993;
+	--dark-secondary: #da5f24;
+	--dark-tetriary: #f39468;
+	--dark-quaternary: #f43ea8;
+	--dark-primary-darker: #702972;
+	--dark-secondary-darker: #a14216;
+	--dark-tetriary-darker: #ce7044;
+	--dark-quaternary-darker: #d22188;
+}
+
+@theme {
+	--color-light-primary: var(--light-primary);
+	--color-light-secondary: var(--light-secondary);
+	--color-light-tetriary: var(--light-tetriary);
+	--color-light-quaternary: var(--light-quaternary);
+	--color-light-primary-darker: var(--light-primary-darker);
+	--color-light-secondary-darker: var(--light-secondary-darker);
+	--color-light-tetriary-darker: var(--light-tetriary-darker);
+	--color-light-quaternary-darke: var(--light-quaternary-darker);
+
+	--color-dark-primary: var(--dark-primary);
+	--color-dark-secondary: var(--dark-secondary);
+	--color-dark-tetriary: var(--dark-tetriary);
+	--color-dark-quaternary: var(--dark-quaternary);
+	--color-dark-primary-darker: var(--dark-primary-darker);
+	--color-dark-secondary-darker: var(--dark-secondary-darker);
+	--color-dark-tetriary-darker: var(--dark-tetriary-darker);
+	--color-dark-quaternary-darke: var(--dark-quaternary-darker);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+	--color-background: var(--background);
+	--color-foreground: var(--foreground);
+	--font-jersey: var(--font-jersey_25);
+	--font-sans: var(--font-geist-sans);
+	--font-mono: var(--font-geist-mono);
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+	:root {
+		--background: #0a0a0a;
+		--foreground: #ededed;
+
+		--light-primary: #903993;
+		--light-secondary: #da5f24;
+		--light-tetriary: #f39468;
+		--light-quaternary: #f43ea8;
+		--light-primary-darker: #702972;
+		--light-secondary-darker: #c94f16;
+		--light-tetriary-darker: #ce7044;
+		--light-quaternary-darker: #d22188;
+
+		--dark-primary: #305de9;
+		--dark-secondary: #ca020f;
+		--dark-tetriary: #f3c353;
+		--dark-quaternary: #f88ccb;
+		--dark-primary-darker: #123bb7;
+		--dark-secondary-darker: #9e030e;
+		--dark-tetriary-darker: #c59b3a;
+		--dark-quaternary-darker: #f83ea6;
+	}
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+	background: var(--background);
+	color: var(--foreground);
+	font-family: Arial, Helvetica, sans-serif;
 }
