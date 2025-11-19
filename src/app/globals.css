@@ -4,23 +4,29 @@
 	--background: #ffffff;
 	--foreground: #171717;
 
-	--light-primary: #305de9;
-	--light-secondary: #ca020f;
-	--light-tetriary: #f3c353;
-	--light-quaternary: #f88ccb;
-	--light-primary-darker: #123bb7;
-	--light-secondary-darker: #9e030e;
-	--light-tetriary-darker: #c59b3a;
-	--light-quaternary-darker: #f83ea6;
+	--light-primary: #3a63e8;
+	--light-primary-darker: #2a47b3;
 
-	--dark-primary: #903993;
-	--dark-secondary: #da5f24;
-	--dark-tetriary: #f39468;
-	--dark-quaternary: #f43ea8;
-	--dark-primary-darker: #702972;
-	--dark-secondary-darker: #a14216;
-	--dark-tetriary-darker: #ce7044;
-	--dark-quaternary-darker: #d22188;
+	--light-secondary: #c41a1a;
+	--light-secondary-darker: #951414;
+
+	--light-tertiary: #f5c466;
+	--light-tertiary-darker: #d9a63d;
+
+	--light-quaternary: #f68cb9;
+	--light-quaternary-darker: #e95aa1;
+
+	--dark-primary: #81428f;
+	--dark-primary-darker: #5e2d6b;
+
+	--dark-secondary: #d46a3a;
+	--dark-secondary-darker: #a24924;
+
+	--dark-tertiary: #f2a873;
+	--dark-tertiary-darker: #c97844;
+
+	--dark-quaternary: #e864a6;
+	--dark-quaternary-darker: #b73a7a;
 }
 
 @theme {
@@ -56,23 +62,29 @@
 		--background: #0a0a0a;
 		--foreground: #ededed;
 
-		--light-primary: #903993;
-		--light-secondary: #da5f24;
-		--light-tetriary: #f39468;
-		--light-quaternary: #f43ea8;
-		--light-primary-darker: #702972;
-		--light-secondary-darker: #c94f16;
-		--light-tetriary-darker: #ce7044;
-		--light-quaternary-darker: #d22188;
+		--light-primary: #81428f;
+		--light-primary-darker: #5e2d6b;
 
-		--dark-primary: #305de9;
-		--dark-secondary: #ca020f;
-		--dark-tetriary: #f3c353;
-		--dark-quaternary: #f88ccb;
-		--dark-primary-darker: #123bb7;
-		--dark-secondary-darker: #9e030e;
-		--dark-tetriary-darker: #c59b3a;
-		--dark-quaternary-darker: #f83ea6;
+		--light-secondary: #d46a3a;
+		--light-secondary-darker: #a24924;
+
+		--light-tertiary: #f2a873;
+		--light-tertiary-darker: #c97844;
+
+		--light-quaternary: #e864a6;
+		--light-quaternary-darker: #b73a7a;
+
+		--dark-primary: #3a63e8;
+		--dark-primary-darker: #2a47b3;
+
+		--dark-secondary: #c41a1a;
+		--dark-secondary-darker: #951414;
+
+		--dark-tertiary: #f5c466;
+		--dark-tertiary-darker: #d9a63d;
+
+		--dark-quaternary: #f68cb9;
+		--dark-quaternary-darker: #e95aa1;
 	}
 }
 
