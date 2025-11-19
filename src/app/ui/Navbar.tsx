@@ -11,7 +11,7 @@ export default function Navbar() {
 	const links = [
 		{ href: "/posts", text: "Posty" },
 		{ href: "/tags", text: "Tagi" },
-		{ href: "/myactivity", text: "Moja aktywność" },
+		{ href: "/myposts", text: "Moje posty" },
 		{ href: "/createPost", text: "Utwórz post" },
 	];
 
