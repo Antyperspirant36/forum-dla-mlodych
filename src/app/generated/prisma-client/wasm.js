@@ -148,6 +148,10 @@ const config = {
         "fromEnvVar": null,
         "value": "windows",
         "native": true
+      },
+      {
+        "fromEnvVar": null,
+        "value": "rhel-openssl-3.0.x"
       }
     ],
     "previewFeatures": [],
@@ -174,8 +178,8 @@ const config = {
       }
     }
   },
-  "inlineSchema": "generator client {\n  provider = \"prisma-client-js\"\n  output   = \"../src/app/generated/prisma-client\"\n}\n\ndatasource db {\n  provider = \"postgresql\"\n  url      = env(\"DATABASE_URL\")\n}\n\nmodel Post {\n  id        Int      @id @default(autoincrement())\n  title     String\n  content   String\n  published Boolean  @default(false)\n  date      DateTime @default(now())\n  author    String\n\n  comments Comment[]\n}\n\nmodel Comment {\n  id        Int      @id @default(autoincrement())\n  post_id   Int\n  content   String\n  published Boolean  @default(false)\n  date      DateTime @default(now())\n  author    String\n\n  post Post @relation(fields: [post_id], references: [id])\n}\n",
-  "inlineSchemaHash": "cda9fc2afe77f8bd5779e37dede3214ed9bdfc2774c06341fbd6d3f82d615b6d",
+  "inlineSchema": "generator client {\n  provider      = \"prisma-client-js\"\n  binaryTargets = [\"native\", \"rhel-openssl-3.0.x\"]\n  output        = \"../src/app/generated/prisma-client\"\n}\n\ndatasource db {\n  provider = \"postgresql\"\n  url      = env(\"DATABASE_URL\")\n}\n\nmodel Post {\n  id        Int      @id @default(autoincrement())\n  title     String\n  content   String\n  published Boolean  @default(false)\n  date      DateTime @default(now())\n  author    String\n\n  comments Comment[]\n}\n\nmodel Comment {\n  id        Int      @id @default(autoincrement())\n  post_id   Int\n  content   String\n  published Boolean  @default(false)\n  date      DateTime @default(now())\n  author    String\n\n  post Post @relation(fields: [post_id], references: [id])\n}\n",
+  "inlineSchemaHash": "d08f4b78e18240b1fc588a9350634469e03958bf63440a1cae1b0e46950f4401",
   "copyEngine": true
 }
 config.dirname = '/'
