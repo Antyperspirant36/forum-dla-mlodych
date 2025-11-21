@@ -3,7 +3,7 @@ import { X } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { MouseEventHandler, ReactNode, useState } from "react";
+import { MouseEventHandler, ReactNode, useEffect, useState } from "react";
 
 export default function Navbar() {
 	const [open, setOpen] = useState(false);
@@ -26,7 +26,7 @@ export default function Navbar() {
 
 					<div className="hidden md:flex items-center gap-6">
 						{links.map((link) => (
-							<LinkElement href={link.href} key={link.href} className={"text-light-quaternary"}>
+							<LinkElement href={link.href} key={link.href}>
 								{link.text}
 							</LinkElement>
 						))}
@@ -70,15 +70,19 @@ function LinkElement({
 	onClick?: MouseEventHandler;
 }): ReactNode {
 	const pathname = usePathname();
-	const addedClasses = pathname == href ? " text-light-quaternary " : " ";
+	const [clientPathname, setClientPathname] = useState(pathname);
+
+	useEffect(() => {
+		setClientPathname(pathname);
+	}, [pathname]);
 
 	return (
 		<Link
 			href={href}
 			className={
 				(small ? "block px-4 py-2 border-b hover:bg-light-primary-darker " : "hover:text-dark-primary ") +
-				addedClasses +
-				className
+				className +
+				(clientPathname === href ? " text-light-secondary " : " ")
 			}
 			onClick={onClick}
 		>
