@@ -1,6 +1,7 @@
 "use server";
 import z from "zod";
 import { prisma } from "./prisma";
+import { Post } from "../generated/prisma-client";
 
 export enum ReasonFalse {
 	Not_Found,
@@ -117,6 +118,38 @@ export async function getPost(id: number): Promise<GetReturnData> {
 			reason: ReasonFalse.Connection_Error,
 		};
 	}
+}
+
+export async function getMyPostTitles(idList: Array<number>) {
+	const dataArray = await prisma.post.findMany({
+		where: {
+			id: {
+				in: idList,
+			},
+			published: true,
+		},
+		select: {
+			title: true,
+			id: true,
+			date: true,
+		},
+	});
+
+	return dataArray;
+}
+
+export async function getPostTitles() {
+	const data = prisma.post.findMany({
+		select: {
+			id: true,
+			title: true,
+			date: true,
+		},
+		where: {
+			published: true,
+		},
+	});
+	return data;
 }
 
 export interface ErrorsComment {
