@@ -11,7 +11,7 @@ export default function Comment({ username, children, createdAt }: CommentProps)
 		>
 			<div className={`prose max-w-none text-light-primary leading-relaxed ${"prose-sm"}`}>{children}</div>
 			<div className="mt-4 border-t border-light-secondary pt-3 text-sm text-light-secondary text-right italic">
-				{username} • {typeof createdAt === "string" ? createdAt : createdAt.toLocaleString()}
+				{username} • {typeof createdAt === "string" ? createdAt : createdAt.toLocaleString("pl-PL")}
 			</div>
 		</article>
 	);

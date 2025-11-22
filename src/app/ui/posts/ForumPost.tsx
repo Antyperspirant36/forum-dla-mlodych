@@ -19,7 +19,7 @@ export default function Post({ username, title, createdAt, children }: PostProps
 			</header>
 			<div className="text-light-primary-darker space-y-3 leading-relaxed">{children}</div>
 			<div className="mt-4 border-t border-light-secondary pt-3 text-sm text-light-secondary text-right italic">
-				{username} • {typeof createdAt === "string" ? createdAt : createdAt.toLocaleString()}
+				{username} • {typeof createdAt === "string" ? createdAt : createdAt.toLocaleString("pl-PL")}
 			</div>
 		</article>
 	);
