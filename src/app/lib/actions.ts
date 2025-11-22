@@ -45,8 +45,8 @@ export interface GetReturnData {
 
 const validatedForm = z.object({
 	author: z.string().min(3, "Pseudonim jest wymagany"),
-	title: z.string().min(12, "Tytuł jest wymagany"),
-	content: z.string().min(16, "Zawartość jest wymagana"),
+	title: z.string().min(12, "Tytuł jest wymagany (Więcej niż 12 znaków)"),
+	content: z.string().min(16, "Zawartość jest wymagana (Więcej niż 16 znaków)"),
 	date: z.date(),
 });
 
@@ -166,7 +166,7 @@ interface CreateCommentReturnData {
 
 const validatedComment = z.object({
 	author: z.string().min(3, "Pseudonim jest wymagany (więcej niż 3 litery)"),
-	content: z.string().min(16, "Zawartość jest wymagana (więcej niż 16 liter)"),
+	content: z.string().min(8, "Zawartość jest wymagana (więcej niż 8 liter)"),
 	date: z.date(),
 });
 
