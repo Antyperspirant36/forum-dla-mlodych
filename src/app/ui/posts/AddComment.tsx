@@ -9,7 +9,7 @@ export default function AddComment({ postId }: { postId?: number }) {
 		<div>
 			<div className="mx-auto max-w-2xl flex">
 				<button
-					className="ms-auto rounded-2xl shadow-md border border-gray-200 bg-linear-to-br from-light-primary/10 via-light-quaternary/10 to-light-tertiary/10 transform transition-all duration-200 hover:scale-[1.01] hover:shadow-lg p-4 sm:p-5 mb-4"
+					className="ms-auto rounded-2xl shadow-md border border-gray-200 bg-linear-to-br from-light-primary/10 via-light-quaternary/10 to-light-tertiary/10 transform transition-all duration-200 hover:scale-[1.01] hover:shadow-lg p-4 sm:p-5 mb-4 cursor-pointer"
 					onClick={() => setOpen(!open)}
 				>
 					Dodaj komentarz
