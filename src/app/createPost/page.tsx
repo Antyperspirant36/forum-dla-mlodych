@@ -18,6 +18,9 @@ export default function CreatePostForm() {
 						return;
 					}
 
+					const myPosts = JSON.parse(localStorage.getItem("myPosts") ?? "[]");
+					localStorage.setItem("myPosts", JSON.stringify([...myPosts, returnedData.postId]));
+
 					setErrors({});
 					setTimeout(() => redirect(`/`), 3000);
 				}}
