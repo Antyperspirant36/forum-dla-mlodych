@@ -9,7 +9,7 @@ export default function Posts() {
 	useEffect(() => {
 		getPostTitles().then((postsTitles) =>
 			setPosts(
-				postsTitles.sort((postA, postB) => new Date(postA.date).getTime() - new Date(postB.date).getTime())
+				postsTitles.sort((postA, postB) => new Date(postB.date).getTime() - new Date(postA.date).getTime())
 			)
 		);
 	}, []);
