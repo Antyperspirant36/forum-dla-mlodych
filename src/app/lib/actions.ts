@@ -50,7 +50,7 @@ const validatedForm = z.object({
 	title: z.string().min(3, "Tytuł jest wymagany (3 - 32 znaków)").max(32, "Tytuł jest wymagany (3 - 32 znaków)"),
 	content: z
 		.string()
-		.min(16, "Zawartość jest wymagana (8 - 512 znaków)")
+		.min(8, "Zawartość jest wymagana (8 - 512 znaków)")
 		.max(512, "Zawartość jest wymagana (8 - 8192 znaków)"),
 	date: z.date(),
 });
