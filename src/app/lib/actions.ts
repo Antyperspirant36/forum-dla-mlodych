@@ -1,7 +1,6 @@
 "use server";
 import z from "zod";
 import { prisma } from "./prisma";
-import { Post } from "../generated/prisma-client";
 
 export enum ReasonFalse {
 	Not_Found,
@@ -52,7 +51,7 @@ const validatedForm = z.object({
 	content: z
 		.string()
 		.min(16, "Zawartość jest wymagana (8 - 512 znaków)")
-		.max(512, "Zawartość jest wymagana (8 - 512 znaków)"),
+		.max(512, "Zawartość jest wymagana (8 - 8192 znaków)"),
 	date: z.date(),
 });
 
@@ -175,7 +174,7 @@ const validatedComment = z.object({
 	content: z
 		.string()
 		.min(8, "Zawartość jest wymagana (8 - 256 znaków)")
-		.max(256, "Zawartość jest wymagana (8 - 256 znaków)"),
+		.max(256, "Zawartość jest wymagana (8 - 1024 znaków)"),
 	date: z.date(),
 });
 
