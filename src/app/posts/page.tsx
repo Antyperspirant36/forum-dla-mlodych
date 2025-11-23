@@ -17,19 +17,21 @@ export default function Posts() {
 				<h2 className="text-2xl md:text-3xl font-bold text-light-primary leading-snug text-center">Posty</h2>
 			</header>
 			<ul>
-				{posts.map((post) => (
-					<li key={post.id}>
-						<Link
-							href={`posts/${post.id}`}
-							className="border-b-2 py-3 my-2 text-light-secondary flex w-full"
-						>
-							<div className="text-xl wrap-anywhere">{post.title}</div>
-							<div className="ms-auto w-fit text-light-quaternary">
-								{new Date(post.date).toLocaleString("pl-PL")}
-							</div>
-						</Link>
-					</li>
-				))}
+				{posts
+					.sort((postA, postB) => new Date(postA.date).getTime() - new Date(postB.date).getTime())
+					.map((post) => (
+						<li key={post.id}>
+							<Link
+								href={`posts/${post.id}`}
+								className="border-b-2 py-3 my-2 text-light-secondary flex w-full"
+							>
+								<div className="text-xl wrap-anywhere">{post.title}</div>
+								<div className="ms-auto w-fit text-light-quaternary">
+									{new Date(post.date).toLocaleString("pl-PL")}
+								</div>
+							</Link>
+						</li>
+					))}
 			</ul>
 		</article>
 	);

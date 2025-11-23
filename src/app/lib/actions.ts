@@ -44,9 +44,15 @@ export interface GetReturnData {
 }
 
 const validatedForm = z.object({
-	author: z.string().min(3, "Pseudonim jest wymagany"),
-	title: z.string().min(12, "Tytuł jest wymagany (Więcej niż 12 znaków)"),
-	content: z.string().min(16, "Zawartość jest wymagana (Więcej niż 16 znaków)"),
+	author: z
+		.string()
+		.min(3, "Pseudonim jest wymagany (3 - 32 znaków)")
+		.max(32, "Pseudonim jest wymagany (3 - 32 znaków)"),
+	title: z.string().min(3, "Tytuł jest wymagany (3 - 32 znaków)").max(32, "Tytuł jest wymagany (3 - 32 znaków)"),
+	content: z
+		.string()
+		.min(16, "Zawartość jest wymagana (8 - 512 znaków)")
+		.max(512, "Zawartość jest wymagana (8 - 512 znaków)"),
 	date: z.date(),
 });
 
@@ -166,7 +172,10 @@ interface CreateCommentReturnData {
 
 const validatedComment = z.object({
 	author: z.string().min(3, "Pseudonim jest wymagany (więcej niż 3 litery)"),
-	content: z.string().min(8, "Zawartość jest wymagana (więcej niż 8 liter)"),
+	content: z
+		.string()
+		.min(8, "Zawartość jest wymagana (8 - 256 znaków)")
+		.max(256, "Zawartość jest wymagana (8 - 256 znaków)"),
 	date: z.date(),
 });
 
