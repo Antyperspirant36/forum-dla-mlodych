@@ -6,15 +6,21 @@ import { createPost, ErrorsPost } from "@/app/lib/actions";
 
 export default function CreatePostForm() {
 	const [errors, setErrors] = useState<ErrorsPost | undefined>({});
-
+	const [disabled, setDisabled] = useState(false);
 	return (
 		<article className="max-w-2xl mx-auto rounded-2xl shadow-md border border-gray-200 bg-linear-to-br from-light-primary/10 via-light-quaternary/10 to-light-tertiary/10 transform transition-all duration-200 hover:scale-[1.01] hover:shadow-lg p-5 mb-4 mt-5">
 			<form
 				className="space-y-4"
-				action={async function (formData) {
+				onSubmit={async (e) => {
+					e.preventDefault();
+					setDisabled(true);
+
+					const formData = new FormData(e.currentTarget);
 					const returnedData = await createPost(formData);
+
 					if (!returnedData.success) {
 						setErrors(returnedData.errors);
+						setDisabled(false);
 						return;
 					}
 
@@ -74,6 +80,7 @@ export default function CreatePostForm() {
 				<button
 					type="submit"
 					className="mt-2 w-full sm:w-auto px-6 py-2 rounded-md bg-light-quaternary hover:bg-light-quaternary-darker text-sm font-semibold text-white transition-colors duration-200"
+					disabled={disabled}
 				>
 					Zatwierdź
 				</button>
