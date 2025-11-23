@@ -51,7 +51,7 @@ const validatedForm = z.object({
 	content: z
 		.string()
 		.min(8, "Zawartość jest wymagana (8 - 512 znaków)")
-		.max(512, "Zawartość jest wymagana (8 - 8192 znaków)"),
+		.max(8192, "Zawartość jest wymagana (8 - 8192 znaków)"),
 	date: z.date(),
 });
 
@@ -174,7 +174,7 @@ const validatedComment = z.object({
 	content: z
 		.string()
 		.min(8, "Zawartość jest wymagana (8 - 256 znaków)")
-		.max(256, "Zawartość jest wymagana (8 - 1024 znaków)"),
+		.max(1024, "Zawartość jest wymagana (8 - 1024 znaków)"),
 	date: z.date(),
 });
 
