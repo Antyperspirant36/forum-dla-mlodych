@@ -19,7 +19,9 @@ export default function Post({ username, title, createdAt, children }: PostProps
 					{title}
 				</h2>
 			</header>
-			<div className="text-light-primary-darker space-y-3 leading-relaxed wrap-anywhere">{children}</div>
+			<div className="text-light-primary-darker space-y-3 leading-relaxed wrap-anywhere whitespace-pre-wrap">
+				{children}
+			</div>
 			<div className="mt-4 border-t border-light-secondary pt-3 text-sm text-light-secondary text-right italic wrap-anywhere">
 				{username} • {typeof createdAt === "string" ? createdAt : createdAt.toLocaleString("pl-PL")}
 			</div>
