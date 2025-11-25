@@ -77,7 +77,7 @@ export async function createPost(formData: FormData): Promise<CreatePostReturnDa
 		data: {
 			title: parsedData.title,
 			content: parsedData.content,
-			published: false,
+			published: true,
 			date: parsedData.date,
 			author: parsedData.author,
 		},
@@ -198,7 +198,7 @@ export async function createComment(formData: FormData, postId: number = 0): Pro
 	const data = await prisma.comment.create({
 		data: {
 			content: parsedData.content,
-			published: false,
+			published: true,
 			date: parsedData.date,
 			author: parsedData.author,
 			post_id: postId,
