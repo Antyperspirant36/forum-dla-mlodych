@@ -65,7 +65,7 @@ export default function AddComment({ postId }: { postId?: number }) {
 
 						<button
 							type="submit"
-							className="mt-1 w-full sm:w-auto px-5 py-2 rounded-md bg-light-quaternary hover:bg-light-quaternary-darker text-sm font-semibold text-white transition-colors duration-200"
+							className="mt-1 w-full sm:w-auto px-5 py-2 rounded-md bg-light-quaternary hover:bg-light-quaternary-darker text-sm font-semibold text-white transition-colors duration-200 cursor-pointer"
 						>
 							Opublikuj
 						</button>

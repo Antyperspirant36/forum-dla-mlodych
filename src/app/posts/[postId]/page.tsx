@@ -10,11 +10,9 @@ export default async function PostPage(props: PageProps<"/posts/[postId]">) {
 	if (/[a-zA-Z]+/.test(postId)) notFound();
 
 	const res = await getPost(+postId);
-	console.log(res?.reason);
 	if (!res.success) notFound();
 
 	const data = res.data;
-	console.log(data);
 
 	return (
 		<div className="p-5">

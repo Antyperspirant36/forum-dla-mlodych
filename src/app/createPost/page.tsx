@@ -79,7 +79,7 @@ export default function CreatePostForm() {
 
 				<button
 					type="submit"
-					className="mt-2 w-full sm:w-auto px-6 py-2 rounded-md bg-light-quaternary hover:bg-light-quaternary-darker text-sm font-semibold text-white transition-colors duration-200"
+					className="mt-2 w-full sm:w-auto px-6 py-2 rounded-md bg-light-quaternary hover:bg-light-quaternary-darker text-sm font-semibold text-white transition-colors duration-200 cursor-pointer"
 					disabled={disabled}
 				>
 					Zatwierdź
