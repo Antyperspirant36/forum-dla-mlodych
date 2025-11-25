@@ -21,12 +21,12 @@ export default function Home() {
 					Nie powinno tak być, młodzi też mają swoje problemy!
 				</p>
 
-				<h3 className="text-2xl mt-5">Dlaczego nie widzę mojego postu/komentarzu?</h3>
+				{/* <h3 className="text-2xl mt-5">Dlaczego nie widzę mojego postu/komentarzu?</h3>
 				<p>
 					Początkowo każdy post/komentarz jest weryfikowany, nie posiadamy żadnych kont więc trzeba sprawdzać
 					treści czy zawierają hejt albo spam. <br />
 					Jeśli powstaną późniejsze wersje forum prawdopodobnie zostanie to zamienione.
-				</p>
+				</p> */}
 
 				<h3 className="text-2xl mt-5">Czy mogę zgłosić jakieś sugestie?</h3>
 				<p>
